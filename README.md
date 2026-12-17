@@ -1,5 +1,11 @@
 # TristanPbty's Lib
 
+<p align="left">
+  <a href="https://github.com/TristanPbty/tristanpbty-lib"><img src="https://img.shields.io/badge/GITHUB-REPO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://horizonlauncher.com/"><img src="https://img.shields.io/badge/HORIZON-LAUNCHER-5B6CFF?style=for-the-badge&labelColor=1a1a1a" alt="Horizon"></a>
+</p>
+
+
 A lightweight native library for Horizon mods.
 
 ## Overview
